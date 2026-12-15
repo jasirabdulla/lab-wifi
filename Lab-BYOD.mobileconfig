@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>PayloadContent</key>
+<array>
+<dict>
+<key>AutoJoin</key><true/>
+<key>EncryptionType</key><string>WPA2</string>
+<key>HIDDEN_NETWORK</key><false/>
+<key>SSID_STR</key><string>Lab-BYOD</string>
+<key>ProxyType</key><string>None</string>
+<key>EAPClientConfiguration</key>
+<dict>
+<key>AcceptEAPTypes</key>
+<array><integer>21</integer></array>
+<key>TTLSInnerAuthentication</key><string>PAP</string>
+<key>OuterIdentity</key><string>anonymous</string>
+</dict>
+<key>PayloadType</key><string>com.apple.wifi.managed</string>
+<key>PayloadIdentifier</key><string>lab.jasir.wifi.labbyod</string>
+<key>PayloadUUID</key><string>6B1F2C3A-9D4E-4F5A-8B7C-1A2B3C4D5E61</string>
+<key>PayloadVersion</key><integer>1</integer>
+<key>PayloadDisplayName</key><string>Lab-BYOD Wi-Fi</string>
+</dict>
+</array>
+<key>PayloadDisplayName</key><string>Lab-BYOD Wi-Fi (EAP-TTLS / PAP)</string>
+<key>PayloadDescription</key><string>Joins Lab-BYOD using EAP-TTLS with PAP inner authentication for Meraki Access Manager with Entra ID.</string>
+<key>PayloadIdentifier</key><string>lab.jasir.profile.labbyod</string>
+<key>PayloadOrganization</key><string>Jasir Lab</string>
+<key>PayloadType</key><string>Configuration</string>
+<key>PayloadUUID</key><string>0C9E8D7B-6A5F-4E3D-2C1B-0A9F8E7D6C52</string>
+<key>PayloadVersion</key><integer>1</integer>
+<key>PayloadRemovalDisallowed</key><false/>
+</dict>
+</plist>
